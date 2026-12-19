@@ -50,6 +50,7 @@ web_server:
     username: !secret web_server_username
     password: !secret web_server_password
   log: false
+  ota: false   # keeps the captive portal's /update upload page off the normal network
 
 # Enable logging
 logger:
@@ -62,7 +63,7 @@ api:
 
 ota:
   - platform: esphome
-    password: !secret ota_password   # must match the password already on the device
+    encryption: {}   # uses the api encryption key
 
 wifi:
   ssid: !secret wifi_ssid
