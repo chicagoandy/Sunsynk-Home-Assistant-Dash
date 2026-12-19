@@ -45,15 +45,11 @@ esp32:
 
 # Enable webserver
 web_server:
-  port: 80
   auth:
-    type: digest 
+    type: digest
     username: !secret web_server_username
     password: !secret web_server_password
-  version: 2
   log: false
-  ota: false
-  include_internal: false  # Don't expose internal sensors on web UI
 
 # Enable logging
 logger:
@@ -489,7 +485,7 @@ sensor:
     address: 220
     unit_of_measurement: "V"
     accuracy_decimals: 2
-    device_class: battery
+    device_class: voltage
     value_type: S_WORD
     filters:
       - multiply: 0.01
@@ -502,7 +498,7 @@ sensor:
     address: 221
     unit_of_measurement: "V"
     accuracy_decimals: 2
-    device_class: battery
+    device_class: voltage
     value_type: S_WORD
     filters:
       - multiply: 0.01
@@ -515,7 +511,7 @@ sensor:
     address: 222
     unit_of_measurement: "V"
     accuracy_decimals: 2
-    device_class: battery
+    device_class: voltage
     value_type: S_WORD
     filters:
       - multiply: 0.01
@@ -528,7 +524,7 @@ sensor:
     address: 201
     unit_of_measurement: "V"
     accuracy_decimals: 2
-    device_class: battery
+    device_class: voltage
     value_type: S_WORD
     filters:
       - multiply: 0.01
@@ -541,7 +537,7 @@ sensor:
     address: 202
     unit_of_measurement: "V"
     accuracy_decimals: 2
-    device_class: battery
+    device_class: voltage
     value_type: S_WORD
     filters:
       - multiply: 0.01
@@ -554,7 +550,7 @@ sensor:
     address: 203
     unit_of_measurement: "V"
     accuracy_decimals: 2
-    device_class: battery
+    device_class: voltage
     value_type: S_WORD
     filters:
       - multiply: 0.01      
